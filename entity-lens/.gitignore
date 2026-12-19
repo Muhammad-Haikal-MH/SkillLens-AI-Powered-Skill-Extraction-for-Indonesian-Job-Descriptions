@@ -1,0 +1,23 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local environment and model artifacts
+.env
+.env.*
+!.env.example
+backend/ai/training_artifacts/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
