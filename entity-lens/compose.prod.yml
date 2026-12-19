@@ -1,0 +1,6 @@
+services:
+  backend:
+    image: ghcr.io/muhammad-haikal-mh/skilllens-ner-backend:${IMAGE_TAG:?Set IMAGE_TAG}
+
+  frontend:
+    image: ghcr.io/muhammad-haikal-mh/skilllens-ner-frontend:${IMAGE_TAG:?Set IMAGE_TAG}
